@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Merna Magdy - Front-End Developer & Freelancer Portfolio">
+    <title>Merna Magdy | Front-End Developer & Freelancer</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container-fluid px-4 px-md-5">
+            <a class="navbar-brand fw-bold" href="#home">Merna<span class="brand-accent">.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#wordpress">WordPress</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#freelance">Freelance</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+        <div class="container-fluid px-4 px-md-5 h-100">
+            <div class="row align-items-center h-100">
+                <div class="col-lg-6 hero-image-container text-lg-center">
+                    <div class="hero-image-wrapper">
+                        <img src="https://raw.githubusercontent.com/MernaaMagdy/portfolioo/main/me.png" alt="Merna Magdy" class="hero-image">
+                    </div>
+                </div>
+                <div class="col-lg-6 hero-content">
+                    <div class="hero-text-container">
+                        <h1 class="hero-title">Hi, I'm <span class="gradient-text">Merna Magdy</span></h1>
+                        <p class="hero-subtitle">Front-End Developer & Freelancer</p>
+                        <p class="hero-description">
+                            I'm a passionate front-end developer and freelancer creating beautiful, responsive, and modern web experiences. Currently a third-year Computer Science student dedicated to building clean UI/UX experiences.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary btn-lg btn-animated me-3">
+                                <i class="fas fa-project-diagram"></i> View Projects
+                            </a>
+                            <a href="#contact" class="btn btn-outline-primary btn-lg btn-animated">
+                                <i class="fas fa-envelope"></i> Contact Me
+                            </a>
+                            <a href="cv.pdf" download class="btn btn-accent btn-lg btn-animated ms-2">
+                                <i class="fas fa-download"></i> Download CV
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-text">Scroll to explore</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section py-5">
+        <div class="container px-4 px-md-5">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="about-content">
+                        <p class="about-text">
+                            I'm a <strong>third-year Computer Science student</strong> from the CS Department with a deep passion for web development. I specialize in creating responsive, modern, and visually stunning websites that provide exceptional user experiences.
+                        </p>
+                        <p class="about-text">
+                            With expertise in front-end technologies and freelancing experience, I've successfully completed numerous projects across different platforms. I'm focused on writing clean code, implementing modern UI/UX practices, and delivering professional solutions that exceed client expectations.
+                        </p>
+                        <p class="about-text">
+                            My interests span from responsive web design and WordPress development to interactive JavaScript applications. I'm particularly passionate about creating clean, intuitive interfaces and optimizing the user experience on every project.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <h3 class="stat-number">50+</h3>
+                                <p class="stat-label">Projects Completed</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 class="stat-number">30+</h3>
+                                <p class="stat-label">Happy Clients</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 class="stat-number">3+</h3>
+                                <p class="stat-label">Years Experience</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-highlight">
+                        <div class="highlight-card">
+                            <h3><i class="fas fa-laptop-code"></i> Front-End Developer</h3>
+                            <p>Specialized in creating modern, responsive websites using HTML, CSS, Bootstrap, and JavaScript.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <h3><i class="fas fa-store"></i> WordPress & WooCommerce</h3>
+                            <p>Experienced in developing professional WordPress websites and e-commerce solutions using WooCommerce.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <h3><i class="fas fa-handshake"></i> Freelancer</h3>
+                            <p>Active on Khamsat, Mostaql, and Nafezly with excellent ratings and positive client reviews.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills-section py-5">
+        <div class="container px-4 px-md-5">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="row">
+                <!-- Front-End -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="skill-category">Front-End Development</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-name">HTML5</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">CSS3</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">JavaScript</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Bootstrap</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programming Languages -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-terminal"></i>
+                        </div>
+                        <h3 class="skill-category">Programming Languages</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-name">C#</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Python</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">OOP</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Data Structures</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Databases & CMS -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3 class="skill-category">Databases & CMS</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-name">SQL</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Database Design</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">WordPress</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 92%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">WooCommerce</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Problem Solving -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-puzzle-piece"></i>
+                        </div>
+                        <h3 class="skill-category">Problem Solving</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-name">Algorithm Design</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Debugging</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">System Design</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Critical Thinking</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- E-Commerce -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h3 class="skill-category">E-Commerce Solutions</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-name">WooCommerce Setup</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 92%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Store Design</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Payment Integration</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Product Management</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UI/UX Design -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3 class="skill-category">UI/UX & Design</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-name">Responsive Design</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">UI/UX Principles</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Layout Design</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 92%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Typography</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORDPRESS & WOOCOMMERCE PROJECTS -->
+    <section id="wordpress" class="projects-section wordpress-projects py-5">
+        <div class="container px-4 px-md-5">
+            <div class="section-header">
+                <h2 class="section-title">WordPress & WooCommerce Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="row">
+                <!-- Arabian Drive -->
+                <div class="col-lg-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="https://raw.githubusercontent.com/MernaaMagdy/portfolioo/main/arabiandrive.png" alt="Arabian Drive" class="project-image">
+                            <div class="project-overlay">
+                                <div class="overlay-content">
+                                    <a href="https://arabiandrive.com/" target="_blank" class="btn btn-sm btn-light me-2">
+                                        <i class="fas fa-external-link-alt"></i> Visit Website
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Arabian Drive</h3>
+                            <p class="project-description">
+                                A professional automotive and car news platform developed using WordPress and WooCommerce. The website features a modern responsive design, organized content structure, and optimized performance for displaying automotive news and services professionally.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">WordPress</span>
+                                <span class="tech-badge">WooCommerce</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Zinza Jewelry -->
+                <div class="col-lg-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="https://raw.githubusercontent.com/MernaaMagdy/portfolioo/main/zinzajewelry.png" alt="Zinza Jewelry" class="project-image">
+                            <div class="project-overlay">
+                                <div class="overlay-content">
+                                    <a href="https://zinzajewelry.com/" target="_blank" class="btn btn-sm btn-light me-2">
+                                        <i class="fas fa-external-link-alt"></i> Visit Website
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Zinza Jewelry</h3>
+                            <p class="project-description">
+                                A modern WooCommerce jewelry store designed with an elegant luxury user interface. The website includes responsive product pages, organized shopping experience, and optimized e-commerce functionality for a smooth professional online shopping experience.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">WordPress</span>
+                                <span class="tech-badge">WooCommerce</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAMMING & FRONT-END PROJECTS -->
+    <section id="projects" class="projects-section frontend-projects py-5">
+        <div class="container px-4 px-md-5">
+            <div class="section-header">
+                <h2 class="section-title">Front-End & Programming Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="row">
+                <!-- Astra Skin -->
+                <div class="col-lg-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="https://raw.githubusercontent.com/MernaaMagdy/portfolioo/main/AstraSkin.jpg" alt="Astra Skin" class="project-image">
+                            <div class="project-overlay">
+                                <div class="overlay-content">
+                                    <a href="https://github.com/MernaaMagdy/AstraSkin" target="_blank" class="btn btn-sm btn-light me-2">
+                                        <i class="fab fa-github"></i> View Code
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Astra Skin</h3>
+                            <p class="project-description">
+                                A modern responsive skincare and beauty website with clean UI design, elegant sections, responsive layouts, and smooth user experience. Built with modern front-end technologies.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">HTML5</span>
+                                <span class="tech-badge">CSS3</span>
+                                <span class="tech-badge">Bootstrap</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kasper -->
+                <div class="col-lg-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="https://raw.githubusercontent.com/MernaaMagdy/portfolioo/main/kasper.jpg" alt="Kasper" class="project-image">
+                            <div class="project-overlay">
+                                <div class="overlay-content">
+                                    <a href="https://github.com/MernaaMagdy/Kasper" target="_blank" class="btn btn-sm btn-light me-2">
+                                        <i class="fab fa-github"></i> View Code
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Kasper</h3>
+                            <p class="project-description">
+                                A creative responsive landing page inspired by modern agency and portfolio designs with smooth sections and professional UI layout. Showcases modern web design principles.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">HTML5</span>
+                                <span class="tech-badge">CSS3</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trattoria Nova -->
+                <div class="col-lg-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="https://raw.githubusercontent.com/MernaaMagdy/portfolioo/main/trattorianova.png" alt="Trattoria Nova" class="project-image">
+                            <div class="project-overlay">
+                                <div class="overlay-content">
+                                    <a href="https://github.com/MernaaMagdy/Trattoria-Nova" target="_blank" class="btn btn-sm btn-light me-2">
+                                        <i class="fab fa-github"></i> View Code
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Trattoria Nova</h3>
+                            <p class="project-description">
+                                A responsive restaurant website with modern food presentation, elegant typography, clean sections, and interactive user interface. Perfect example of modern restaurant web design.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">HTML5</span>
+                                <span class="tech-badge">CSS3</span>
+                                <span class="tech-badge">Bootstrap</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leon -->
+                <div class="col-lg-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="https://raw.githubusercontent.com/MernaaMagdy/portfolioo/main/leon.png" alt="Leon" class="project-image">
+                            <div class="project-overlay">
+                                <div class="overlay-content">
+                                    <a href="https://github.com/MernaaMagdy/Leon" target="_blank" class="btn btn-sm btn-light me-2">
+                                        <i class="fab fa-github"></i> View Code
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Leon</h3>
+                            <p class="project-description">
+                                A modern creative agency landing page with clean responsive design, minimal UI, and smooth visual experience. Demonstrates modern web design aesthetics and user interaction principles.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">HTML5</span>
+                                <span class="tech-badge">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FREELANCING EXPERIENCE -->
+    <section id="freelance" class="freelance-section py-5">
+        <div class="container px-4 px-md-5">
+            <div class="section-header">
+                <h2 class="section-title">Freelancing Experience</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <!-- Platforms -->
+            <div class="row mb-5">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <a href="https://khamsat.com/user/merna_magdyy" target="_blank" class="freelance-platform-card">
+                        <div class="platform-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>Khamsat</h3>
+                        <p>Professional freelance projects and services</p>
+                        <div class="platform-link"><i class="fas fa-arrow-right"></i></div>
+                    </a>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <a href="https://mostaql.com/u/Merna_Magdyy" target="_blank" class="freelance-platform-card">
+                        <div class="platform-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h3>Mostaql</h3>
+                        <p>Web development and design projects</p>
+                        <div class="platform-link"><i class="fas fa-arrow-right"></i></div>
+                    </a>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <a href="https://nafezly.com/u/MernaMagdy" target="_blank" class="freelance-platform-card">
+                        <div class="platform-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Nafezly</h3>
+                        <p>Innovative freelance solutions and services</p>
+                        <div class="platform-link"><i class="fas fa-arrow-right"></i></div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="testimonials-container">
+                <h3 class="text-center mb-4 mt-5">Client Testimonials</h3>
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="testimonial-slide">
+                                <img src="https://raw.githubusercontent.com/MernaaMagdy/portfolioo/main/testimonials1.png" alt="Testimonial 1">
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="testimonial-slide">
+                                <img src="https://raw.githubusercontent.com/MernaaMagdy/portfolioo/main/testimonials2.png" alt="Testimonial 2">
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="testimonial-slide">
+                                <img src="https://raw.githubusercontent.com/MernaaMagdy/portfolioo/main/testimonials3.png" alt="Testimonial 3">
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="testimonial-slide">
+                                <img src="https://raw.githubusercontent.com/MernaaMagdy/portfolioo/main/testimonials4.png" alt="Testimonial 4">
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services-section py-5">
+        <div class="container px-4 px-md-5">
+            <div class="section-header">
+                <h2 class="section-title">My Services</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Front-End Website Development</h3>
+                        <p>Creating modern, responsive websites using HTML, CSS, Bootstrap, and JavaScript.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Responsive Web Design</h3>
+                        <p>Designing beautiful, mobile-first websites that work seamlessly across all devices.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fab fa-wordpress"></i>
+                        </div>
+                        <h3>WordPress Website Development</h3>
+                        <p>Building professional WordPress websites with custom features and optimizations.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h3>WooCommerce Store Development</h3>
+                        <p>Creating fully functional e-commerce stores with WooCommerce and WordPress.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <h3>Landing Page Design</h3>
+                        <p>Designing high-converting landing pages with modern UI/UX principles.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>Portfolio Websites</h3>
+                        <p>Building elegant portfolio websites to showcase your work professionally.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Website Customization</h3>
+                        <p>Customizing existing websites to meet your specific needs and requirements.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-bug"></i>
+                        </div>
+                        <h3>Bug Fixing & UI Improvements</h3>
+                        <p>Fixing bugs and improving UI to enhance your website's performance and appearance.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>UI/UX Consultation</h3>
+                        <p>Providing expert consultation on user interface and user experience design.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="education-section py-5">
+        <div class="container px-4 px-md-5">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="education-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h3>Computer Science Student</h3>
+                                <p class="timeline-date">Currently in 3rd Year</p>
+                                <p class="timeline-description">
+                                    Pursuing a degree in Computer Science from the CS Department. Developing strong foundations in software development, algorithms, data structures, and problem-solving.
+                                </p>
+                                <div class="education-highlights">
+                                    <span class="highlight-tag">Data Structures</span>
+                                    <span class="highlight-tag">Algorithms</span>
+                                    <span class="highlight-tag">OOP</span>
+                                    <span class="highlight-tag">Database Design</span>
+                                    <span class="highlight-tag">Web Development</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section py-5">
+        <div class="container px-4 px-md-5">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="contact-info">
+                        <h3 class="mb-4">Let's Connect</h3>
+                        <p class="contact-description">
+                            I'm always interested in hearing about new projects and opportunities. Feel free to reach out through any of the channels below.
+                        </p>
+                        <div class="contact-items">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-detail">
+                                    <h4>Email</h4>
+                                    <a href="mailto:merna@example.com">merna.magdy0099@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-detail">
+                                    <h4>Phone</h4>
+                                    <a href="tel:+201234567890">+201112926081</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://wa.me/201112926081" class="social-link" title="Whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                            <a href="https://linkedin.com/in/merna-magdy-fouad" class="social-link" title="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/MernaaMagdy" class="social-link" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <form class="contact-form" id="contactForm" method="POST" action="https://formspree.io/f/myzwykbw">
+                        <div class="mb-3">
+                            <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" name="subject" class="form-control" placeholder="Subject" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-100" id="submitBtn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer py-4">
+        <div class="container px-4 px-md-5">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p>&copy; 2025 Merna Magdy. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#home" class="back-to-top">
+                        <i class="fas fa-arrow-up"></i> Back to Top
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
